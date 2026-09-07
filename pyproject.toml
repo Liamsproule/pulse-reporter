@@ -1,0 +1,24 @@
+[project]
+name = "pulse-reporter"
+version = "0.1.0"
+description = "Tiny, never-raising health reporter for unattended programs: a local heartbeat file plus a push to a monitoring relay."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Liamsproule/pulse-reporter"
+
+[dependency-groups]
+dev = ["pytest>=8", "tzdata>=2024.1"]  # tzdata: test-only, gives Windows a zone database
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pulse_reporter"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
