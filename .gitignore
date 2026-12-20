@@ -6,3 +6,5 @@ dist/
 build/
 *.egg-info/
 scratch/
+docs/jobs/
+docs/archive/jobs/
